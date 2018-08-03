@@ -1,6 +1,6 @@
 # What is Phenrsteno?
 
-Phenrsteno is a truly phonetic stenotype system for [Plover](https://github.com/openstenoproject/plover "GitHub repository for Plover"). It’s optimised for non-rhotic accents such as Received Pronunciation, but really anyone might like to use it.
+Phenrsteno is a truly phonetic stenotype system for [Plover](https://github.com/openstenoproject/plover "GitHub repository for Plover"). It’s designed for non-rhotic accents such as Received Pronunciation, but really anyone might like to use it.
 
 ![phenrsteno layout](./png/layout.png)
 
