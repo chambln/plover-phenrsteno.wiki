@@ -33,15 +33,15 @@ This sections describes how you can transcribe phonemes other than those printed
 
 Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ/ and /eɪ/ arise naturally from the layout, whereas strokes for the other vowel sounds are in the table below.
 
-| Vowel | Stroke |
-| :---- | :----- |
-| /ə/   | `-`    |
-| /ɒ/   | `ae`   |
-| /iː/  | `ɪʊ`   |
-| /uː/  | `eʊ`   |
-| /ɑː/  | `aɪʊ`  |
-| /ɔː/  | `aeɪʊ` |
-| /əʊ/  | `aeʊ`  |
+| Vowel        | Stroke                 |
+| :----------- | :--------------------- |
+| /ə/ or /ɜː/  | `-`                    |
+| /ɒ/          | `ae`                   |
+| /iː/         | `ɪʊ`                   |
+| /uː/         | `eʊ`                   |
+| /ɑː/         | `aɪʊ` or sometimes `a` |
+| /ɔː/         | `aeɪʊ`                 |
+| /əʊ/ or /oʊ/ | `aeʊ`                  |
 
 Note that for /ə/ you’re not pressing any vowel keys at all.
 
