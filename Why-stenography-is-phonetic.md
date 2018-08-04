@@ -6,4 +6,4 @@ When you listen to the spoken word, you're not thinking about spelling. Despite 
 
 # Phonetic ambiguity
 
-Spoken English is not perfect. Occasionally you find ambiguity, for example homonyms and word boundary errors. Part of the stenographer's job is to resolve these ambiguties during transcription. <!-- TODO: examples of disambiguation strokes, maybe in the next article? -->
+Spoken English is not perfect. Occasionally you find ambiguity, for example homonyms and word boundary errors. Part of the stenographer's job is to resolve these ambiguities during transcription. <!-- TODO: examples of disambiguation strokes, maybe in the next article? -->
