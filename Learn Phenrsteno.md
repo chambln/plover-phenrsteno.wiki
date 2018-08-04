@@ -18,7 +18,7 @@ Now you have the power to turn IPA transcriptions directly into words\! When tra
 
 Step (1) you already know. Then there are some resources to help you with step (2) if you get stuck:
 
-  - Look it up in [this chart on Wikipedia](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet_chart#Vowels)
+  - Look it up in [this chart on Wikipedia](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet_chart_for_English_dialects)
   - Look up your word on [Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Main_Page) and see if it has an IPA transcription
 
 For step (3) you should memorise the information in the diagrams and tables in this article.
