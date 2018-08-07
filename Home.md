@@ -10,7 +10,7 @@ To see more, continue to \[\[Learn Phenrsteno\]\].
 
 ## Etymology
 
-Phenrsteno (/ˌfεnə'stεnəʊ/) is a very aggressive portmanteau of PHonemic English Non-Rhotic Steno.
+Phenrsteno (/ˌfεnə'stεnəʊ/) is a very aggressive portmanteau of PHonemic English Non-Rhotic STENO.
 
 # Installation guide
 
