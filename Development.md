@@ -2,13 +2,10 @@
 
 To-do:
 
-  - \[x\] Use unicode IPA symbols for stroke notation
-      - \[x\] If that works, convert my dictionaries to this new format
+  - \[ \] Combine `prefixes.json` and `suffixes.json` -\> `affixes.json` for simplicity
   - \[ \] Implement prefix keys
       - \[ \] Integrate with [prefix support](https://github.com/openstenoproject/plover/issues/974)
       - \[ \] Or use a Python dictionary as a workaround
-  - \[ \] Combine `prefixes.json` and `suffixes.json` -\> `affixes.json` for simplicity
-  - \[x\] Use `pypandoc` to have `setup.py` automatically convert `README.md` into rst
 
 Ideas:
 
