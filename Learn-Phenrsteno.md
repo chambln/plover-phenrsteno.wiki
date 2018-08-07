@@ -43,7 +43,7 @@ Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ
 | /ɔː/         | `aeɪʊ`                 |
 | /əʊ/ or /oʊ/ | `aeʊ`                  |
 
-Note that for /ə/ you’re not pressing any vowel keys at all.
+Note that for /ə/ you’re not pressing any vowel keys at all. Interestingly, `eɪʊ` is not used at all. In the future it could be used for disambiguation or non-word translations.
 
 ## Consonants
 
@@ -71,12 +71,12 @@ Chorded phonemes under the right hand:
 
 | Final consonant | Right-hand stroke |
 | :-------------- | :---------------- |
-| /p/             | `ft`              |
-| /b/             | `ftʃ`             |
-| /k/             | `td`              |
-| /θ/, /ð/        | `tdʃ`             |
-| /ŋ/             | `ng`              |
-| /m/             | `ftnd`            |
+| /p/             | `-ft`              |
+| /b/             | `-ftʃ`             |
+| /k/             | `-td`              |
+| /θ/, /ð/        | `-tdʃ`             |
+| /ŋ/             | `-ng`              |
+| /m/             | `-ftnd`            |
 
 # Put it all together
 
