@@ -9,4 +9,4 @@ To-do:
 
 Ideas:
 
-  - Use a corpus of corresponding word-IPA data to generate a fallback dictionary for perfectly phonetic translations
+  - Use a corpus of corresponding word-IPA data to generate a fallback dictionary for perfect phonetic translations
