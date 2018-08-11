@@ -31,19 +31,20 @@ This sections describes how you can transcribe phonemes other than those printed
 
 ![Phenrsteno vowels](./png/layout-vowels.png)
 
-Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ/ and /eɪ/ arise naturally from the layout, whereas strokes for the other vowel sounds are in the table below.
+Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ/ and /eɪ/ arise naturally from the layout, whereas strokes for the other vowel sounds are in the table below. Notice that when transcribing /ə/ you’re not pressing any vowel keys at all.
 
-| Vowel        | Stroke                 |
-| :----------- | :--------------------- |
-| /ə/ or /ɜː/  | `-`                    |
-| /ɒ/          | `ae`                   |
-| /iː/         | `ɪʊ`                   |
-| /uː/         | `eʊ`                   |
-| /ɑː/         | `aɪʊ` or sometimes `a` |
-| /ɔː/         | `aeɪʊ`                 |
-| /əʊ/ or /oʊ/ | `aeʊ`                  |
+| Stroke                 | Vowel                 |
+| :--------------------- | :-------------------- |
+| `ae`                   | /ɒ/                   |
+| `ɪʊ`                   | /iː/                  |
+| `eʊ`                   | /uː/                  |
+| `aɪʊ` or sometimes `a` | /ɑː/                  |
+| `aeɪʊ`                 | /ɔː/                  |
+| `aeʊ`                  | /əʊ/ or /oʊ/          |
+| `eɪʊ`                  | stressed /əː/ or /ɜː/ |
+| `-`                    | unstressed /ə/        |
 
-Note that for /ə/ you’re not pressing any vowel keys at all. Interestingly, `eɪʊ` is not used at all. In the future it could be used for disambiguation or non-word translations.
+`eɪʊ` is used to differentiate between, for example, unstressed verb 'has' (/həz/) and stressed pronoun 'hers' (/həːz/). The former has a *short, unstressed* /ə/ sound, so no vowel keys are pressed; whereas the latter has a *longer, drawn out* sound /əː/ and so `eɪʊ` is used instead.
 
 ## Consonants
 
@@ -71,12 +72,12 @@ Chorded phonemes under the right hand:
 
 | Final consonant | Right-hand stroke |
 | :-------------- | :---------------- |
-| /p/             | `-ft`              |
-| /b/             | `-ftʃ`             |
-| /k/             | `-td`              |
-| /θ/, /ð/        | `-tdʃ`             |
-| /ŋ/             | `-ng`              |
-| /m/             | `-ftnd`            |
+| /p/             | `-ft`             |
+| /b/             | `-ftʃ`            |
+| /k/             | `-td`             |
+| /θ/, /ð/        | `-tdʃ`            |
+| /ŋ/             | `-ng`             |
+| /m/             | `-ftnd`           |
 
 # Put it all together
 
