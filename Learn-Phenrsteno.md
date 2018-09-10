@@ -66,7 +66,7 @@ Chorded phonemes under the left hand:
 | /h/               | `ptw`            |
 | /n/               | `bd`             |
 | /m/               | `bdr`            |
-| /θ/               | `bt`             |
+| /θ/, /ð/          | `bt`             |
 
 Chorded phonemes under the right hand:
 
