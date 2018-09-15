@@ -31,7 +31,7 @@ Linguists divide syllables into three parts: onset, nucleus, and coda. The onset
 
 ## Nucleus (vowels)
 
-![Phenrsteno vowels](./png/layout-vowels.png)
+![Phenrsteno vowels](./png/layout-nucleus.png)
 
 Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ/ and /eɪ/ arise naturally from the layout, whereas strokes for the other vowel sounds are in the table below. Notice that when transcribing /ə/ you’re not pressing any vowel keys at all.
 
@@ -50,7 +50,7 @@ Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ
 
 ## Onset (initial consonants)
 
-![Phenrsteno consonants](./png/layout-consonants.png)
+![Phenrsteno consonants](./png/layout-onset.png)
 
 Chorded phonemes under the left hand:
 
@@ -71,6 +71,8 @@ Chorded phonemes under the left hand:
 | /θ/, /ð/          | `bt`             |
 
 ## Coda (final consonants)
+
+![Phenrsteno consonants](./png/layout-coda.png)
 
 Chorded phonemes under the right hand's fingers:
 
