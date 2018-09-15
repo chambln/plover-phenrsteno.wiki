@@ -29,25 +29,6 @@ This sections describes how you can transcribe phonemes other than those printed
 
 Linguists divide syllables into three parts: onset, nucleus, and coda. The onset is the initial consonant sound or sounds. The nucleus is the vowel sound in the middle. The coda is the final consonant sound or sounds. For example, /streɪndʒ/ (strange) has onset /str/, nucleus /eɪ/ and coda /ndʒ/.
 
-## Nucleus (vowels)
-
-![Phenrsteno vowels](./png/layout-nucleus.png)
-
-Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ/ and /eɪ/ arise naturally from the layout, whereas strokes for the other vowel sounds are in the table below. Notice that when transcribing /ə/ you’re not pressing any vowel keys at all.
-
-| Stroke                 | Vowel                 |
-| :--------------------- | :-------------------- |
-| `ae`                   | /ɒ/                   |
-| `ɪʊ`                   | /iː/                  |
-| `eʊ`                   | /uː/                  |
-| `aɪʊ` or sometimes `a` | /ɑː/                  |
-| `aeɪʊ`                 | /ɔː/                  |
-| `aeʊ`                  | /əʊ/ or /oʊ/          |
-| `eɪʊ`                  | stressed /əː/ or /ɜː/ |
-| `-`                    | unstressed /ə/        |
-
-`eɪʊ` is used to differentiate between, for example, unstressed verb 'has' (/həz/) and stressed pronoun 'hers' (/həːz/). The former has a *short, unstressed* /ə/ sound, so no vowel keys are pressed; whereas the latter has a *longer, drawn out* sound /əː/ and so `eɪʊ` is used instead.
-
 ## Onset (initial consonants)
 
 ![Phenrsteno consonants](./png/layout-onset.png)
@@ -69,6 +50,25 @@ Chorded phonemes under the left hand:
 | /n/               | `bd`             |
 | /m/               | `bdr`            |
 | /θ/, /ð/          | `bt`             |
+
+## Nucleus (vowels)
+
+![Phenrsteno vowels](./png/layout-nucleus.png)
+
+Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ/ and /eɪ/ arise naturally from the layout, whereas strokes for the other vowel sounds are in the table below. Notice that when transcribing /ə/ you’re not pressing any vowel keys at all.
+
+| Stroke                 | Vowel                 |
+| :--------------------- | :-------------------- |
+| `ae`                   | /ɒ/                   |
+| `ɪʊ`                   | /iː/                  |
+| `eʊ`                   | /uː/                  |
+| `aɪʊ` or sometimes `a` | /ɑː/                  |
+| `aeɪʊ`                 | /ɔː/                  |
+| `aeʊ`                  | /əʊ/ or /oʊ/          |
+| `eɪʊ`                  | stressed /əː/ or /ɜː/ |
+| `-`                    | unstressed /ə/        |
+
+`eɪʊ` is used to differentiate between, for example, unstressed verb 'has' (/həz/) and stressed pronoun 'hers' (/həːz/). The former has a *short, unstressed* /ə/ sound, so no vowel keys are pressed; whereas the latter has a *longer, drawn out* sound /əː/ and so `eɪʊ` is used instead.
 
 ## Coda (final consonants)
 
