@@ -27,7 +27,9 @@ For step (3) you should memorise the information in the diagrams and tables in t
 
 This sections describes how you can transcribe phonemes other than those printed on the keys.
 
-## Vowels
+Linguists divide syllables into three parts: onset, nucleus, and coda. The onset is the initial consonant sound or sounds. The nucleus is the vowel sound in the middle. The coda is the final consonant sound or sounds. For example, /streɪndʒ/ (strange) has onset /str/, nucleus /eɪ/ and coda /ndʒ/.
+
+## Nucleus (vowels)
 
 ![Phenrsteno vowels](./png/layout-vowels.png)
 
@@ -46,7 +48,7 @@ Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ
 
 `eɪʊ` is used to differentiate between, for example, unstressed verb 'has' (/həz/) and stressed pronoun 'hers' (/həːz/). The former has a *short, unstressed* /ə/ sound, so no vowel keys are pressed; whereas the latter has a *longer, drawn out* sound /əː/ and so `eɪʊ` is used instead.
 
-## Consonants
+## Onset (initial consonants)
 
 ![Phenrsteno consonants](./png/layout-consonants.png)
 
@@ -68,7 +70,9 @@ Chorded phonemes under the left hand:
 | /m/               | `bdr`            |
 | /θ/, /ð/          | `bt`             |
 
-Chorded phonemes under the right hand:
+## Coda (final consonants)
+
+Chorded phonemes under the right hand's fingers:
 
 | Final consonant | Right-hand stroke |
 | :-------------- | :---------------- |
