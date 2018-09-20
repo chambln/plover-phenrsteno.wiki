@@ -10,11 +10,11 @@ The Phenrsteno layout is built to transcribe phonemes, so printed on the keys ar
 
 ![Phenrsteno layout with simple legends](./png/layout-simple.png)
 
-Now you have the power to turn IPA transcriptions directly into words\! When transcribing a word, you’ll need to think about:
+Now you have the power to turn IPA transcriptions directly into words\! To transcribe a word, split it into syllables, then for each syllable think about:
 
-1.  How the word is **pronounced**
-2.  The **phonemes** that make up that **pronunciation**
-3.  The strokes for its **phonemes**
+1.  How the syllable is **pronounced**
+2.  The sequence of **phonemes** that describe its pronunciation
+3.  The steno **stroke** for each phoneme
 
 Step (1) you already know. Then there are some resources to help you with step (2) if you get stuck:
 
