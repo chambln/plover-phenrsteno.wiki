@@ -65,20 +65,20 @@ Chorded phonemes under the left hand:
 
 ![Phenrsteno nucleus](./png/layout-nucleus.png)
 
-Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ/ and /eɪ/ arise naturally from the layout, whereas strokes for the other vowel sounds are in the table below. Notice that when transcribing /ə/ you’re not pressing any vowel keys at all.
+Some secondary vowel sounds are shown in the diagram above. Diphthongs /aɪ/, /eɪ/ and /aʊ/ arise naturally from the layout, whereas strokes for the other vowel sounds are less obvious.
 
 | Stroke                 | Vowel                 |
 | :--------------------- | :-------------------- |
-| `ae`                   | /ɒ/                   |
-| `ɪʊ`                   | /iː/                  |
+| `ae`                   | /ɒ/ or /o/            |
+| `ɪʊ`                   | /iː/ or /i:ə/         |
 | `eʊ`                   | /uː/                  |
 | `aɪʊ` or sometimes `a` | /ɑː/                  |
 | `aeɪʊ`                 | /ɔː/                  |
 | `aeʊ`                  | /əʊ/ or /oʊ/          |
-| `eɪʊ`                  | /ɜː/                  |
+| `eɪʊ`                  | /əː/ or /ɜː/          |
 | `-`                    | /ə/                   |
 
-`eɪʊ` is used to differentiate between, for example, unstressed verb 'has' (/həz/) and stressed pronoun 'hers' (/həːz/). The former has a *short, unstressed* /ə/ sound, so no vowel keys are pressed; whereas the latter has a *longer, drawn out* sound /əː/ and so `eɪʊ` is used instead.
+Notice that when transcribing /ə/ you’re not pressing any vowel keys at all. `eɪʊ` is used to differentiate between, for example, unstressed verb 'has' (/həz/) and stressed pronoun 'hers' (/həːz/). The former has a *short, unstressed* /ə/ sound, so no vowel keys are pressed; whereas the latter has a *longer, drawn out* sound /əː/ and so `eɪʊ` is used instead.
 
 ## Coda (final consonants)
 
