@@ -70,7 +70,7 @@ Some secondary vowel sounds are shown in the diagram above. Diphthongs /aɪ/, /e
 | Stroke                 | Vowel                 |
 | :--------------------- | :-------------------- |
 | `ae`                   | /ɒ/ or /o/            |
-| `ɪʊ`                   | /iː/ or /i:ə/         |
+| `ɪʊ`                   | /iː/ or /iːə/         |
 | `eʊ`                   | /uː/                  |
 | `aɪʊ` or sometimes `a` | /ɑː/                  |
 | `aeɪʊ`                 | /ɔː/                  |
