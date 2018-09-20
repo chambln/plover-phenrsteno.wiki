@@ -28,7 +28,7 @@ For step (3) you should memorise the information in the diagrams and tables in t
 - ["Trash"][trash] is pronounced /traʃ/, so its stroke is `traʃ`.
 - ["Send"][send] is pronounced /sεnd/, so its stroke is `send` (the `e` key is used for the /ε/ phoneme).
 - ["Tetris"][Tetris] has two syllables: /tε trɪs/, so its strokes are `te/trɪf` (`-f` is also used for the /v/ and /s/ phonemes).
-- ["Race"][race] (/reɪs/) and ["Raise"][raise] (/reɪz/) are distinguished only by their last phoneme. Their strokes are `reɪf` and `reɪz`, respectively.
+- ["Race"][race] (/reɪs/) and ["raise"][raise] (/reɪz/) are distinguished only by their last phoneme. Their strokes are `reɪf` and `reɪz`, respectively.
 - ["Strange"][strange] is pronounced /streɪndʒ/, so its stroke is `streɪndʃ` (since `-ʃ` is also used for /ʒ/).
 - For a word like ["bidding"][bidding] we can use `-g` to append the '-ing' suffix: `bɪd` for 'bid', but `bɪdg` for 'bidding' (otherwise it would be two syllables: `bɪ/dɪng` for /bɪdɪŋ/).
 - ["Piled"][piled] is pronounced /paɪld/, so its stroke is `paɪdl` (the `-d` key acts as the `{^ed}` suffix in this case, despite occuring before `-l`).
