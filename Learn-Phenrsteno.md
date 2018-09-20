@@ -6,7 +6,7 @@ Linguists use the word **[phoneme](https://en.wikipedia.org/wiki/Phoneme)** to d
 
 # The layout
 
-The Phenrsteno layout is built to transcribe phonemes, so printed on the keys are the IPA symbols that represent those phonemes. Below is a simplified diagram of the layout.
+The Phenrsteno layout is built to transcribe phonemes, so printed on the keys are the IPA symbols that represent those phonemes. Below is a **simplified** diagram of the layout.
 
 ![Phenrsteno layout with simple legends](./png/layout-simple.png)
 
