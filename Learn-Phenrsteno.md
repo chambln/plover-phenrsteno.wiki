@@ -118,5 +118,6 @@ Here is the fulo diagram for reference:
 [stroke-race]:    ./png/example/race.png
 [stroke-raise]:   ./png/example/raise.png
 [stroke-strange]: ./png/example/strange.png
+[stroke-bid]:     ./png/example/bid.png
 [stroke-bidding]: ./png/example/bidding.png
 [stroke-piled]:   ./png/example/piled.png
