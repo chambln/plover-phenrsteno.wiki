@@ -25,13 +25,13 @@ For step (3) you should memorise the information in the diagrams and tables in t
 
 ## Worked examples
 
-- ["Trash"][trash] is pronounced /traʃ/, so its stroke is `traʃ`.
-- ["Send"][send] is pronounced /sεnd/, so its stroke is `send` (the `e` key is used for the /ε/ phoneme).
-- ["Tetris"][Tetris] has two syllables: /tε trɪs/, so its strokes are `te/trɪf` (`-f` is also used for the /v/ and /s/ phonemes).
-- ["Race"][race] (/reɪs/) and ["raise"][raise] (/reɪz/) are distinguished only by their last phoneme. Their strokes are `reɪf` and `reɪz`, respectively.
-- ["Strange"][strange] is pronounced /streɪndʒ/, so its stroke is `streɪndʃ` (since `-ʃ` is also used for /ʒ/).
-- For a word like ["bidding"][bidding] we can use `-g` to append the '-ing' suffix: `bɪd` for 'bid', but `bɪdg` for 'bidding' (otherwise it would be two syllables: `bɪ/dɪng` for /bɪdɪŋ/).
-- ["Piled"][piled] is pronounced /paɪld/, so its stroke is `paɪdl` (the `-d` key acts as the `{^ed}` suffix in this case, despite occuring before `-l`).
+- ["Trash"][wt-trash] is pronounced /traʃ/, so its stroke is [`traʃ`][stroke-trash].
+- ["Send"][wt-send] is pronounced /sεnd/, so its stroke is [`send`][stroke-send] (the `e` key is used for the /ε/ phoneme).
+- ["Tetris"][wt-Tetris] has two syllables: /tε trɪs/, so its strokes are [`te/trɪf`][stroke-Tetris] (`-f` is also used for the /v/ and /s/ phonemes).
+- ["Race"][wt-race] (/reɪs/) and ["raise"][wt-raise] (/reɪz/) are distinguished only by their last phoneme. Their strokes are [`reɪf`][stroke-race] and [`reɪz`,][stroke-raise] respectively.
+- ["Strange"][wt-strange] is pronounced /streɪndʒ/, so its stroke is [`streɪndʃ`][stroke-strange] (since `-ʃ` is also used for /ʒ/).
+- For a word like ["bidding"][wt-bidding] we can use `-g` to append the '-ing' suffix: [`bɪd`][stroke-bid] for 'bid', but [`bɪdg`][stroke-bidding] for 'bidding' (otherwise it would be two syllables: `bɪ/dɪng` for /bɪdɪŋ/).
+- ["Piled"][wt-piled] is pronounced /paɪld/, so its stroke is [`paɪdl`][stroke-piled] (the `-d` key acts as the `{^ed}` suffix in this case, despite occuring before `-l`).
 
 # Chorded phonemes
 
@@ -102,11 +102,21 @@ Here is the fulo diagram for reference:
 
 ![Full Phenrsteno layout](./png/layout.png)
 
-[trash]: https://en.wiktionary.org/wiki/trash#Pronunciation
-[send]: https://en.wiktionary.org/wiki/send#Pronunciation
-[Tetris]: https://en.wiktionary.org/wiki/Tetris#Pronunciation
-[race]: https://en.wiktionary.org/wiki/race#Pronunciation
-[raise]: https://en.wiktionary.org/wiki/raise#Pronunciation
-[strange]: https://en.wiktionary.org/wiki/strange#Pronunciation
-[bidding]: https://en.wiktionary.org/wiki/bidding#Pronunciation
-[piled]: https://en.wiktionary.org/wiki/piled#Pronunciation
+
+[wt-trash]:   https://en.wiktionary.org/wiki/trash#Pronunciation
+[wt-send]:    https://en.wiktionary.org/wiki/send#Pronunciation
+[wt-Tetris]:  https://en.wiktionary.org/wiki/Tetris#Pronunciation
+[wt-race]:    https://en.wiktionary.org/wiki/race#Pronunciation
+[wt-raise]:   https://en.wiktionary.org/wiki/raise#Pronunciation
+[wt-strange]: https://en.wiktionary.org/wiki/strange#Pronunciation
+[wt-bidding]: https://en.wiktionary.org/wiki/bidding#Pronunciation
+[wt-piled]:   https://en.wiktionary.org/wiki/piled#Pronunciation
+
+[stroke-trash]:   ./png/example/trash.png
+[stroke-send]:    ./png/example/send.png
+[stroke-Tetris]:  ./png/example/Tetris.png
+[stroke-race]:    ./png/example/race.png
+[stroke-raise]:   ./png/example/raise.png
+[stroke-strange]: ./png/example/strange.png
+[stroke-bidding]: ./png/example/bidding.png
+[stroke-piled]:   ./png/example/piled.png
