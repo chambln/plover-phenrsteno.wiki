@@ -23,15 +23,25 @@ Step (1) you already know. Then there are some resources to help you with step (
 
 For step (3) you should memorise the information in the diagrams and tables in this article.
 
+## Worked examples
+
+- ["Trash"][trash] is pronounced /traʃ/, so its stroke is `traʃ`.
+- ["Send"][send] is pronounced /sεnd/, so its stroke is `send` (the `e` key is used for the /ε/ phoneme).
+- ["Tetris"][Tetris] has two syllables: /tε trɪs/, so its strokes are `te/trɪf` (`-f` is also used for the /v/ and /s/ phonemes).
+- ["Race"][race] (/reɪs/) and ["Raise"][raise] (/reɪz/) are distinguished only by their last phoneme. Their strokes are `reɪf` and `reɪz`, respectively.
+- ["Strange"][strange] is pronounced /streɪndʒ/, so its stroke is `streɪndʒ`.
+- For a word like ["bidding"][bidding] we can use `-g` to append the '-ing' suffix: `bɪd` for 'bid', but `bɪdg` for 'bidding' (otherwise it would be two syllables: `bɪ/dɪng` for /bɪdɪŋ/).
+- ["Piled"][piled] is pronounced /paɪld/, so its stroke is `paɪdl` (the `-d` key acts as the `{^ed}` suffix in this case, despite occuring before `-l`).
+
 # Chorded phonemes
 
 This sections describes how you can transcribe phonemes other than those printed on the keys.
 
-Linguists divide syllables into three parts: onset, nucleus, and coda. The onset is the initial consonant sound or sounds. The nucleus is the vowel sound in the middle. The coda is the final consonant sound or sounds. For example, /streɪndʒ/ (strange) has onset /str/, nucleus /eɪ/ and coda /ndʒ/.
+Linguists divide syllables into three parts: onset, nucleus, and coda. The onset is the initial consonant sound or sounds, the nucleus is the vowel sound in the middle, and the coda is the final consonant sound or sounds.
 
 ## Onset (initial consonants)
 
-![Phenrsteno consonants](./png/layout-onset.png)
+![Phenrsteno onset](./png/layout-onset.png)
 
 Chorded phonemes under the left hand:
 
@@ -53,7 +63,7 @@ Chorded phonemes under the left hand:
 
 ## Nucleus (vowels)
 
-![Phenrsteno vowels](./png/layout-nucleus.png)
+![Phenrsteno nucleus](./png/layout-nucleus.png)
 
 Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ/ and /eɪ/ arise naturally from the layout, whereas strokes for the other vowel sounds are in the table below. Notice that when transcribing /ə/ you’re not pressing any vowel keys at all.
 
@@ -72,13 +82,14 @@ Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ
 
 ## Coda (final consonants)
 
-![Phenrsteno consonants](./png/layout-coda.png)
+![Phenrsteno coda](./png/layout-coda.png)
 
 Chorded phonemes under the right hand's fingers:
 
 | Final consonant | Right-hand stroke |
 | :-------------- | :---------------- |
 | /p/             | `-ft`             |
+elif 'e' in 
 | /b/             | `-ftʃ`            |
 | /k/             | `-td`             |
 | /θ/, /ð/        | `-tdʃ`            |
@@ -87,6 +98,14 @@ Chorded phonemes under the right hand's fingers:
 
 # Put it all together
 
-Here is the full diagram for reference:
+Here is the fulo diagram for reference:
 
 ![Full Phenrsteno layout](./png/layout.png)
+
+[trash]: https://en.wiktionary.org/wiki/trash#Pronunciation
+[send]: https://en.wiktionary.org/wiki/send#Pronunciation
+[Tetris]: https://en.wiktionary.org/wiki/Tetris#Pronunciation
+[race]: https://en.wiktionary.org/wiki/race#Pronunciation
+[strange]: https://en.wiktionary.org/wiki/strange#Pronunciation
+[bidding]: https://en.wiktionary.org/wiki/bidding#Pronunciation
+[piled]: https://en.wiktionary.org/wiki/piled#Pronunciation
