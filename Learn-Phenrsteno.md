@@ -75,8 +75,8 @@ Some secondary vowel sounds are shown in the diagram above. Diphthongs like /aɪ
 | `aɪʊ` or sometimes `a` | /ɑː/                  |
 | `aeɪʊ`                 | /ɔː/                  |
 | `aeʊ`                  | /əʊ/ or /oʊ/          |
-| `eɪʊ`                  | stressed /əː/ or /ɜː/ |
-| `-`                    | unstressed /ə/        |
+| `eɪʊ`                  | /ɜː/                  |
+| `-`                    | /ə/                   |
 
 `eɪʊ` is used to differentiate between, for example, unstressed verb 'has' (/həz/) and stressed pronoun 'hers' (/həːz/). The former has a *short, unstressed* /ə/ sound, so no vowel keys are pressed; whereas the latter has a *longer, drawn out* sound /əː/ and so `eɪʊ` is used instead.
 
@@ -97,7 +97,7 @@ Chorded phonemes under the right hand's fingers:
 
 # Put it all together
 
-Here is the fulo diagram for reference:
+Here is the full diagram for reference:
 
 ![Full Phenrsteno layout](./png/layout.png)
 
