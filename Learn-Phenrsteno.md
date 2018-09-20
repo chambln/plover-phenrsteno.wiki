@@ -89,7 +89,6 @@ Chorded phonemes under the right hand's fingers:
 | Final consonant | Right-hand stroke |
 | :-------------- | :---------------- |
 | /p/             | `-ft`             |
-elif 'e' in 
 | /b/             | `-ftʃ`            |
 | /k/             | `-td`             |
 | /θ/, /ð/        | `-tdʃ`            |
