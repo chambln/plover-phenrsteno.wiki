@@ -20,6 +20,7 @@ Phenrsteno (/ˌfεnə'stεnəʊ/) is a very aggressive portmanteau of PHonemic E
 
 To-do:
 
+  - \[ \] Support for popular steno machines
   - \[ \] Have the plugin provide this repo's dictionaries to the user on installation
   - \[ \] Implement prefix keys
       - \[ \] Integrate with [prefix support](https://github.com/openstenoproject/plover/issues/974)
