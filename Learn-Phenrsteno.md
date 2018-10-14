@@ -33,11 +33,25 @@ For step (3) you should memorise the information in the diagrams and tables in t
 
 ![stroke-send]
 
-- ["Tetris"][wt-Tetris] has two syllables: /tε trɪs/, so its strokes are [`te/trɪf`][stroke-Tetris] (`-f` is also used for the /v/ and /s/ phonemes).
-- ["Race"][wt-race] (/reɪs/) and ["raise"][wt-raise] (/reɪz/) are distinguished only by their last phoneme. Their strokes are [`reɪf`][stroke-race] and [`reɪz`,][stroke-raise] respectively.
-- ["Strange"][wt-strange] is pronounced /streɪndʒ/, so its stroke is [`streɪndʃ`][stroke-strange] (since `-ʃ` is also used for /ʒ/).
-- For a word like ["bidding"][wt-bidding] we can use `-g` to append the '-ing' suffix: [`bɪd`][stroke-bid] for 'bid', but [`bɪdg`][stroke-bidding] for 'bidding' (otherwise it would be two syllables: `bɪ/dɪng` for /bɪ dɪŋ/).
-- ["Piled"][wt-piled] is pronounced /paɪld/, so its stroke is [`paɪdl`][stroke-piled] (the `-d` key acts as the `{^ed}` suffix in this case, despite occuring before `-l`).
+- ["Tetris"][wt-Tetris] has two syllables: /tε trɪs/, so its strokes are `te/trɪf` (`-f` is also used for the /v/ and /s/ phonemes).
+
+![stroke-Tetris]
+
+- ["Race"][wt-race] (/reɪs/) and ["raise"][wt-raise] (/reɪz/) are distinguished only by their last phoneme. Their strokes are `reɪf` and `reɪz`, respectively.
+
+![stroke-race] ![stroke-raise]
+
+- ["Strange"][wt-strange] is pronounced /streɪndʒ/, so its stroke is `streɪndʃ` (since `-ʃ` is also used for /ʒ/).
+
+![stroke-strange]
+
+- For a word like ["bidding"][wt-bidding] we can use `-g` to append the '-ing' suffix: `bɪd` for 'bid', but `bɪdg` for 'bidding' (otherwise it would be two syllables: `bɪ/dɪng` for /bɪ dɪŋ/).
+
+![stroke-bid] ![stroke-bidding]
+
+- ["Piled"][wt-piled] is pronounced /paɪld/, so its stroke is `paɪdl` (the `-d` key acts as the `{^ed}` suffix in this case, despite occuring before `-l`).
+
+![stroke-piled]
 
 
 [wt-trash]:   https://en.wiktionary.org/wiki/trash#Pronunciation
