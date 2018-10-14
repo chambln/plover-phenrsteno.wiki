@@ -1,8 +1,12 @@
 # The layout
 
-The Phenrsteno layout is built to transcribe phonemes, so printed on the keys are the IPA symbols that represent those phonemes. Below is a **simplified** diagram of the layout.
+The Phenrsteno layout is built to transcribe phonemes, so printed on the keys are the IPA symbols that represent those phonemes. Below is a simplified diagram of the layout.
 
 ![Phenrsteno layout with simple legends](./png/layout-simple.png)
+
+Look at [this Wikipedia article](https://en.wikipedia.org/wiki/Help:IPA/English) to see what phonemes these symbols correspond to.
+
+# How to write with it
 
 To transcribe a word, first split it into syllables, then for each syllable think about:
 
