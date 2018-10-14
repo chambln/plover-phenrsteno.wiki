@@ -25,8 +25,14 @@ For step (3) you should memorise the information in the diagrams and tables in t
 
 ## Worked examples
 
-- ["Trash"][wt-trash] is pronounced /traʃ/, so its stroke is `traʃ` ![stroke-trash]
-- ["Send"][wt-send] is pronounced /sεnd/, so its stroke is [`send`][stroke-send] (the `e` key is used for the /ε/ phoneme).
+- ["Trash"][wt-trash] is pronounced /traʃ/, so its stroke is `traʃ`
+
+![stroke-trash]
+
+- ["Send"][wt-send] is pronounced /sεnd/, so its stroke is `send` (the `e` key is used for the /ε/ phoneme).
+
+![stroke-send]
+
 - ["Tetris"][wt-Tetris] has two syllables: /tε trɪs/, so its strokes are [`te/trɪf`][stroke-Tetris] (`-f` is also used for the /v/ and /s/ phonemes).
 - ["Race"][wt-race] (/reɪs/) and ["raise"][wt-raise] (/reɪz/) are distinguished only by their last phoneme. Their strokes are [`reɪf`][stroke-race] and [`reɪz`,][stroke-raise] respectively.
 - ["Strange"][wt-strange] is pronounced /streɪndʒ/, so its stroke is [`streɪndʃ`][stroke-strange] (since `-ʃ` is also used for /ʒ/).
