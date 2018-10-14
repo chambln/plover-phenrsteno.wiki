@@ -1,4 +1,4 @@
-# Chorded phonemes
+# Shapes for the other phonemes
 
 This sections describes how you can transcribe phonemes other than those printed on the keys.
 
