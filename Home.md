@@ -33,4 +33,4 @@ To-do:
 Ideas:
 
   - Use a corpus of corresponding word-IPA data to generate a fallback dictionary for exact phonetic translations
-  - Create a chart like [this one](https://redd.it/78ei3n)
+  - Create a 2-key combo table like [this one](https://redd.it/78ei3n)
