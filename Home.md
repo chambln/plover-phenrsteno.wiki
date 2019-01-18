@@ -4,7 +4,7 @@
 
 # What is Phenrsteno?
 
-Phenrsteno is a machine shorthand theory implemented as a system for [Plover](https://github.com/openstenoproject/plover "GitHub repository for Plover"). It's designed for non-rhotic accents—British English in particular—but really anyone might like to use it or adapt it to their own [idiolect](https://en.wiktionary.org/wiki/idiolect).
+Phenrsteno is a machine shorthand theory implemented as a system for [Plover](https://github.com/openstenoproject/plover "GitHub repository for Plover"). It's designed for [non-rhotic](https://en.wikipedia.org/wiki/Rhoticity_in_English) accents—British English in particular—but really anyone might like to use it or adapt it to their own [idiolect](https://en.wiktionary.org/wiki/idiolect).
 
 ![Stenotype layout for Phenrsteno](./png/layout.png)
 
