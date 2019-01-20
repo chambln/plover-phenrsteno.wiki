@@ -13,7 +13,7 @@ us to communicate with the computer in that way.
 
 Part of the stenographer's job is to resolve ambiguity.  For
 example heterographic homophones (way, weigh) and word
-boundary errors (A WAY, AWay), or even a combination thereof
+boundary errors (a way, away), or even a combination thereof
 (await, a weight).
 
 <!--
