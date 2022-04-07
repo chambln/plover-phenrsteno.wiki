@@ -19,18 +19,3 @@ Theories like StenEd and Phoenix are largely phonetic. Many words can be stroked
 Why non-rhotic? Well, I'm from the East Midlands in the UK, and here we don't pronounce our r's unless they're followed by a vowel. American theories like StenEd mean I have to subvocalise with an American accent, which creates mental friction when writing. I made this theory so that my fingers could turn the voice in my head into text on-screen as smoothly as possible.
 
 Phenrsteno (/ˌfεnə'stεnəʊ/) is a very aggressive portmanteau of PHonemic English Non-Rhotic STENOgraphy.
-
-# Development
-
-To-do:
-
-  - \[ \] Support for popular steno machines
-  - \[ \] Have the plugin provide this repo's dictionaries to the user on installation
-  - \[ \] Implement prefix keys
-      - \[ \] Integrate with [prefix support](https://github.com/openstenoproject/plover/issues/974)
-      - \[ \] Or use a Python dictionary as a workaround
-
-Ideas:
-
-  - Use a corpus of corresponding word-IPA data to generate a fallback dictionary for exact phonetic translations
-  - Create a 2-key combo table like [this one](https://redd.it/78ei3n)
