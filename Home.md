@@ -10,7 +10,7 @@ Phenrsteno is a machine shorthand theory implemented as a system for [Plover](ht
 
 The symbols printed on the keys are [IPA](https://en.wikipedia.org/wiki/IPA) symbols, and they represent [phonemes](https://en.wikipedia.org/wiki/Phoneme)—the elementary units of sound that make up words. This allows Phenrsteno to be completely phonetic and independent of spelling.
 
-To see more, continue to \[\[Lesson 1: Phonemes\]\].
+To see more, continue to [[Lesson 1: Phonemes]].
 
 ## History
 
